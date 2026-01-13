@@ -3,17 +3,12 @@ package com.example.elasticsearch;
 import co.elastic.clients.elasticsearch.ElasticsearchClient;
 import co.elastic.clients.elasticsearch._types.SortOrder;
 import com.example.elasticsearch.utils.EsUtils;
-import co.elastic.clients.elasticsearch._types.Time;
 import co.elastic.clients.elasticsearch.core.*;
 import co.elastic.clients.elasticsearch.indices.*;
 import co.elastic.clients.elasticsearch.indices.ExistsRequest;
-import co.elastic.clients.elasticsearch.license.PostRequest;
 import co.elastic.clients.json.JsonData;
 import co.elastic.clients.transport.endpoints.BooleanResponse;
 import com.example.elasticsearch.entity.User;
-import com.example.elasticsearch.utils.EsUtils;
-import jdk.swing.interop.SwingInterOpUtils;
-import org.elasticsearch.client.RequestOptions;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -22,7 +17,7 @@ import java.io.IOException;
 import java.util.ArrayList;
 
 @SpringBootTest
-class test1 {
+class ElasticsearchTest {
 
     @Autowired
     ElasticsearchClient elasticsearchClient;
